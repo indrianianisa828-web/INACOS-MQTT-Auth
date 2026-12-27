@@ -1,0 +1,10 @@
+user vision
+topic write inacos/test/control/movement
+topic write inacos/test/telemetry/vision
+
+user robot
+topic read inacos/test/control/movement
+
+user dashboard
+topic read inacos/test/control/movement
+topic read inacos/test/telemetry/vision
